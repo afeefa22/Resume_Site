@@ -1,0 +1,218 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #faf8f4;
+  color: #2b2b2b;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: "Poppins", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a { color: #4f7d79; text-decoration: none; }
+
+#site-header {
+  background-color: #4f7d79;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 34px 50px;
+}
+
+#header-identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#header-identity .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 3px solid #e7c4b5;
+  object-fit: cover;
+  display: block;
+}
+
+#header-identity h1 {
+  font-size: 1.6em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#header-identity .tagline {
+  font-size: 0.95em;
+  color: #dbeae7;
+  margin-top: 4px;
+}
+
+#header-contact {
+  display: flex;
+  flex: 1;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin-left: 40px;
+}
+
+#header-contact p {
+  font-size: 0.85em;
+  color: #eef4f2;
+  line-height: 1.4;
+  text-align: center;
+}
+
+#header-contact span.label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.75em;
+  color: #b9d6d1;
+}
+
+#site-nav {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e7ded2;
+}
+
+#site-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+#site-nav ul li a {
+  display: block;
+  padding: 14px 20px;
+  color: #6b6b6b;
+  font-size: 0.88em;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+}
+
+#site-nav ul li a:hover { color: #2b2b2b; }
+
+#site-nav ul li a.active {
+  color: #4f7d79;
+  border-bottom-color: #4f7d79;
+}
+
+#content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 40px 60px 40px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 30px 34px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 18px rgba(79, 125, 121, 0.08);
+}
+
+.card .kicker {
+  display: inline-block;
+  background-color: #f4e3da;
+  color: #a15d3f;
+  font-size: 0.72em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.card h2 {
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  font-size: 1.05em;
+  font-weight: 600;
+  color: #4f7d79;
+  margin: 16px 0 6px 0;
+}
+
+.card p { margin-bottom: 10px; color: #444444; }
+
+ul.list { margin-left: 20px; margin-bottom: 10px; }
+ul.list li { margin-bottom: 8px; color: #444444; }
+
+table.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+}
+
+table.info-table th, table.info-table td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee2d8;
+}
+
+table.info-table th {
+  font-size: 0.78em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #a9a196;
+  font-weight: 600;
+}
+
+.skill-row { margin-bottom: 16px; }
+
+.skill-row .skill-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88em;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2b2b2b;
+}
+
+.skill-bar-outer {
+  background-color: #f0ece4;
+  border-radius: 20px;
+  height: 8px;
+  width: 100%;
+}
+
+.skill-bar-inner {
+  background-color: #4f7d79;
+  height: 8px;
+  border-radius: 20px;
+}
+
+.contact-box {
+  background-color: #faf3ee;
+  border-radius: 10px;
+  padding: 18px 22px;
+}
+
+.contact-box p { margin-bottom: 8px; }
+
+#site-footer {
+  text-align: center;
+  padding: 24px 0 10px 0;
+}
+
+#site-footer .validator-badge img { border: 0; height: 31px; width: 88px; }
+
+@media (max-width: 700px) {
+  #site-header { padding: 24px 20px; justify-content: flex-start; }
+  #header-contact { width: 100%; margin-left: 0; justify-content: space-between; }
+  #site-nav ul { padding: 0 20px; }
+  #content { padding: 26px 20px 40px 20px; }
+  .card { padding: 22px 20px; }
+}
